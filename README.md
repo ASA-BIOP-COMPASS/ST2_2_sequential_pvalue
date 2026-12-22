@@ -1,7 +1,7 @@
 # Statistis Toolbox: Sequential $p$-value
 
 **Authors:** Jiangtao Gou  
-**Affiliations:** Department of Mathematics and Statistics, Villanova University 
+**Affiliations:** Department of Mathematics and Statistics, Villanova University    
 **Date:** December 22, 2026
 
 ## Overview
