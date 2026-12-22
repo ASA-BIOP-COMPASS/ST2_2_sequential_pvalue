@@ -35,12 +35,12 @@ Equivalently, $\varsigma_k$ is the supremum of the levels at which all observed 
 $$
 \begin{aligned}
 \varsigma_k
-&= \sup\left\{\mu :
+&= \sup\{\mu :
     \max_{1\leq \ell\leq k}
-    \bigl[Z_\ell-c_\ell(\mu)\bigr] \leq 0\right\} \\
-&= \sup\left\{\mu :
+    \bigl[Z_\ell-c_\ell(\mu)\bigr] \leq 0\} \\
+&= \sup\{\mu :
     \min_{1\leq \ell\leq k}
-    \bigl[p_\ell-\eta_\ell(\mu)\bigr] \geq 0\right\}.
+    \bigl[p_\ell-\eta_\ell(\mu)\bigr] \geq 0\}.
 \end{aligned}
 $$
 
