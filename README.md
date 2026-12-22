@@ -21,12 +21,12 @@ In a group sequential design, an overall $p$-value depends on how outcomes from 
 $$
 \begin{aligned}
 \varsigma_k
-&= \inf\{\mu :
+&= \inf\\{\mu :
     \max_{1\leq \ell\leq k}
-    \bigl[Z_\ell-c_\ell(\mu)\bigr] \geq 0\} \\
-&= \inf\{\mu :
+    \bigl[Z_\ell-c_\ell(\mu)\bigr] \geq 0\\} \\
+&= \inf\\{\mu :
     \min_{1\leq \ell\leq k}
-    \bigl[p_\ell-\eta_\ell(\mu)\bigr] \leq 0\}.
+    \bigl[p_\ell-\eta_\ell(\mu)\bigr] \leq 0\\}.
 \end{aligned}
 $$
 
@@ -35,12 +35,12 @@ Equivalently, $\varsigma_k$ is the supremum of the levels at which all observed 
 $$
 \begin{aligned}
 \varsigma_k
-&= \sup\{\mu :
+&= \sup\\{\mu :
     \max_{1\leq \ell\leq k}
-    \bigl[Z_\ell-c_\ell(\mu)\bigr] \leq 0\} \\
-&= \sup\{\mu :
+    \bigl[Z_\ell-c_\ell(\mu)\bigr] \leq 0\\} \\
+&= \sup\\{\mu :
     \min_{1\leq \ell\leq k}
-    \bigl[p_\ell-\eta_\ell(\mu)\bigr] \geq 0\}.
+    \bigl[p_\ell-\eta_\ell(\mu)\bigr] \geq 0\\}.
 \end{aligned}
 $$
 
