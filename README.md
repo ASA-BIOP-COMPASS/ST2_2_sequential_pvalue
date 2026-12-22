@@ -2,6 +2,7 @@
 
 **Authors:** Jiangtao Gou  
 **Affiliations:** Department of Mathematics and Statistics, Villanova University
+**Date:** December 22, 2026
 
 ## Overview
 In this tutorial, we introduce the sequential $p$-value proposed by Liu and Anderson (2008). 
