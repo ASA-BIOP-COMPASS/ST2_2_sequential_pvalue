@@ -48,14 +48,17 @@ A boundary crossing at a given level remains part of the observed history at all
 
 The following figures illustrate how to compute the sequetial $p$-values.
 
-![Figure 1: Sequential $p$-value at the first stage](figures/seqPviz01.png)
+![Alt text for accessibility](figures/seqPviz01.png)
+*Figure 1: Sequential $p$-value at the first stage*
 
-![Figure 2: Sequential $p$-value at the second stage](figures/seqPviz02.png)
+![Alt text for accessibility](figures/seqPviz02.png)
+*Figure 2: Sequential $p$-value at the second stage*
 
-![Figure 3: Sequential $p$-value at the third stage](figures/seqPviz03.png)
+![Alt text for accessibility](figures/seqPviz03.png)
+*Figure 3: Sequential $p$-value at the third stage*
 
-![Figure 4: Sequential $p$-value at the fourth stage](figures/seqPviz04.png)
-
+![Alt text for accessibility](figures/seqPviz04.png)
+*Figure 4: Sequential $p$-value at the fourth stage*
 
 
 ## Implementation in R
